@@ -58,9 +58,9 @@ two check columns update by themselves. If you added cases, check that the Case 
 
 ## Adding a case, a query or a gap
 
-- **New case:** add a function with a `// CASE` marker to the gap's test file, using the next free number. Then add a row to the Results sheet.
-- **New query:** put the `.ql` file in `queries/<gap>/`. `run.sh` copies the whole `queries/` folder into the UntrustIDE clone,
+New case, add a function with a `// CASE` marker to the gap's test file, using the next free number. Then add a row to the Results sheet.
+New query, put the `.ql` file in `queries/<gap>/`. `run.sh` copies the whole `queries/` folder into the UntrustIDE clone,
   so imports of `javascript`, and of `.qll` files next to the query, resolve the same way they do for the original queries.
-- **Listing queries:** if a new query only lists locations instead of reporting flows, add its name to `CATALOGUE` in
+List queries by adding its name to `CATALOGUE` in
   `which_fired.py`. A query at `queries/<gap>/<name>.ql` appears there as `ours_<gap>_<name>`.
-- **New gap:** pick a code, create `tests/<code>.test.js` and `queries/<code>/`, and add the code to `GAP_ORDER` in `which_fired.py`.
+For a new set, pick a code, create `tests/<code>.test.js` and `queries/<code>/`, and add the code to `GAP_ORDER` in `which_fired.py`.
