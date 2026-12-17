@@ -1,0 +1,4 @@
+"sink","URL for sink","col1"
+"JSON.st ... ndData)","file:///home/claude/ext-src/livepreview/media/main.js:343:21:343:44","value sent as a WebSocket message"
+"vscode. ... target)","file:///home/claude/ext-src/livepreview/src/utils/externalBrowserUtils.ts:12:28:12:51","value sent as a URL opened with vscode.env.openExternal"
+"vscode. ... target)","file:///home/claude/ext-src/livepreview/src/utils/externalBrowserUtils.ts:21:28:21:51","value sent as a URL opened with vscode.env.openExternal"

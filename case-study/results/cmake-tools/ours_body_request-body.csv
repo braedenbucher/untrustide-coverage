@@ -1,0 +1,4 @@
+"sink","URL for sink","col1"
+"'\n[==  ...  ==[\n'","file:///home/claude/ext-src/cmake-tools/src/drivers/cmakeServerClient.ts:501:25:501:52","value sent as a socket write"
+"jsonMessage","file:///home/claude/ext-src/cmake-tools/src/drivers/cmakeServerClient.ts:502:25:502:35","value sent as a socket write"
+"'\n]==  ...  ==]\n'","file:///home/claude/ext-src/cmake-tools/src/drivers/cmakeServerClient.ts:503:25:503:52","value sent as a socket write"

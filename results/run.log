@@ -1,0 +1,197 @@
+CodeQL command-line toolchain release 2.15.0.
+Copyright (C) 2019-2023 GitHub, Inc.
+Unpacked in: /home/buche167/codeql
+   Analysis results depend critically on separately distributed query and
+   extractor modules. To list modules that are visible to the toolchain,
+   use 'codeql resolve qlpacks' and 'codeql resolve languages'.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/fileRead-to-eval.ql.
+[1/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/fileRead-to-eval.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/fileRead-to-fileWrite.ql.
+[2/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/fileRead-to-fileWrite.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/fileRead-to-shell.ql.
+[3/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/fileRead-to-shell.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/config-config.ql.
+[4/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/config-config.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/config-fileread.ql.
+[5/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/config-fileread.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/config-network.ql.
+[6/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/config-network.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/config-webServer.ql.
+[7/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/config-webServer.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/fileread-config.ql.
+[8/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/fileread-config.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/fileread-fileread.ql.
+[9/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/fileread-fileread.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/fileread-network.ql.
+[10/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/fileread-network.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/fileread-webServer.ql.
+[11/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/fileread-webServer.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/network-config.ql.
+[12/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/network-config.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/network-fileread.ql.
+[13/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/network-fileread.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/network-network.ql.
+[14/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/network-network.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/network-webServer.ql.
+[15/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/network-webServer.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/webServer-config.ql.
+[16/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/webServer-config.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/webServer-fileread.ql.
+[17/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/webServer-fileread.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/webServer-network.ql.
+[18/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/webServer-network.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/webServer-webServer.ql.
+[19/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/filter-file-write/webServer-webServer.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/network-to-eval.ql.
+[20/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/network-to-eval.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/network-to-fileWrite.ql.
+[21/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/network-to-fileWrite.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/network-to-shell.ql.
+[22/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/network-to-shell.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/vscode-getConfiguration-node.ql.
+[23/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/vscode-getConfiguration-node.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/webServer-to-eval.ql.
+[24/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/webServer-to-eval.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/webServer-to-fileWrite.ql.
+[25/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/webServer-to-fileWrite.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/dataflow/webServer-to-shell.ql.
+[26/45] Found in cache: /home/buche167/UntrustIDE/queries/dataflow/webServer-to-shell.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/body/fileRead-to-requestBody.ql.
+[27/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/body/fileRead-to-requestBody.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/body/request-body.ql.
+[28/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/body/request-body.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/chan/fileRead-to-channel.ql.
+[29/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/chan/fileRead-to-channel.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/chan/network-channel.ql.
+[30/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/chan/network-channel.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/clip/clipboard-to-network.ql.
+[31/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/clip/clipboard-to-network.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/clip/clipboard-to-terminal.ql.
+[32/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/clip/clipboard-to-terminal.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/env/envVar.ql.
+[33/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/env/envVar.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/env/envVar-to-fileWrite.ql.
+[34/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/env/envVar-to-fileWrite.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/env/envVar-to-network.ql.
+[35/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/env/envVar-to-network.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/term/terminal-sendText.ql.
+[36/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/term/terminal-sendText.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/ours/term/untrusted-to-terminal.ql.
+[37/45] Found in cache: /home/buche167/UntrustIDE/queries/ours/term/untrusted-to-terminal.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/source-and-sink/eval.ql.
+WARNING: A problem query must define the @severity property. (/home/buche167/UntrustIDE/queries/source-and-sink/eval.ql:1,1-7,4)
+[38/45] Found in cache: /home/buche167/UntrustIDE/queries/source-and-sink/eval.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/source-and-sink/file-read.ql.
+WARNING: A problem query must define the @severity property. (/home/buche167/UntrustIDE/queries/source-and-sink/file-read.ql:1,1-7,4)
+[39/45] Found in cache: /home/buche167/UntrustIDE/queries/source-and-sink/file-read.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/source-and-sink/filewrite.ql.
+WARNING: A problem query must define the @severity property. (/home/buche167/UntrustIDE/queries/source-and-sink/filewrite.ql:1,1-7,4)
+WARNING: The message uses exactly 0 placeholders, but 1 placeholder entity is provided. (/home/buche167/UntrustIDE/queries/source-and-sink/filewrite.ql:14,27-33)
+[40/45] Found in cache: /home/buche167/UntrustIDE/queries/source-and-sink/filewrite.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/source-and-sink/insecure-net-res.ql.
+WARNING: A problem query must define the @severity property. (/home/buche167/UntrustIDE/queries/source-and-sink/insecure-net-res.ql:1,1-7,4)
+[41/45] Found in cache: /home/buche167/UntrustIDE/queries/source-and-sink/insecure-net-res.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/source-and-sink/insecure-url.ql.
+WARNING: A problem query must define the @severity property. (/home/buche167/UntrustIDE/queries/source-and-sink/insecure-url.ql:1,1-7,4)
+[42/45] Found in cache: /home/buche167/UntrustIDE/queries/source-and-sink/insecure-url.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/source-and-sink/routehandler.ql.
+WARNING: A problem query must define the @severity property. (/home/buche167/UntrustIDE/queries/source-and-sink/routehandler.ql:1,1-7,4)
+[43/45] Found in cache: /home/buche167/UntrustIDE/queries/source-and-sink/routehandler.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/source-and-sink/shell.ql.
+WARNING: A problem query must define the @severity property. (/home/buche167/UntrustIDE/queries/source-and-sink/shell.ql:1,1-7,4)
+[44/45] Found in cache: /home/buche167/UntrustIDE/queries/source-and-sink/shell.ql.
+Compiling query plan for /home/buche167/UntrustIDE/queries/source-and-sink/workspace-setting-api.ql.
+WARNING: A problem query must define the @severity property. (/home/buche167/UntrustIDE/queries/source-and-sink/workspace-setting-api.ql:1,1-7,4)
+[45/45] Found in cache: /home/buche167/UntrustIDE/queries/source-and-sink/workspace-setting-api.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/fileRead-to-eval.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/fileRead-to-fileWrite.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/fileRead-to-shell.ql.
+[1/45 eval 4.9s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/fileRead-to-fileWrite.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/config-config.ql.
+[2/45 eval 4.9s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/fileRead-to-eval.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/config-fileread.ql.
+[3/45 eval 5.1s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/fileRead-to-shell.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/config-network.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/config-webServer.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/fileread-config.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/fileread-fileread.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/fileread-network.ql.
+[4/45 eval 11ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/fileread-fileread.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/fileread-webServer.ql.
+[5/45 eval 12ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/fileread-network.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/network-config.ql.
+[6/45 eval 7ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/fileread-webServer.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/network-fileread.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/network-network.ql.
+[7/45 eval 7ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/network-fileread.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/network-webServer.ql.
+[8/45 eval 6ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/network-network.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/webServer-config.ql.
+[9/45 eval 7ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/network-webServer.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/webServer-fileread.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/webServer-network.ql.
+[10/45 eval 7ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/webServer-fileread.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/webServer-webServer.ql.
+[11/45 eval 7ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/webServer-network.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/network-to-eval.ql.
+[12/45 eval 7ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/webServer-webServer.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/network-to-fileWrite.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/network-to-shell.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/vscode-getConfiguration-node.ql.
+[13/45 eval 2.1s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/config-config.bqrs.
+[14/45 eval 2s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/config-fileread.bqrs.
+[15/45 eval 1.9s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/config-webServer.bqrs.
+[16/45 eval 1.9s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/fileread-config.bqrs.
+[17/45 eval 1.9s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/webServer-config.bqrs.
+[18/45 eval 2s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/config-network.bqrs.
+[19/45 eval 1.9s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/filter-file-write/network-config.bqrs.
+[20/45 eval 1.9s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/vscode-getConfiguration-node.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/webServer-to-eval.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/webServer-to-fileWrite.ql.
+[21/45 eval 2s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/network-to-eval.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/dataflow/webServer-to-shell.ql.
+[22/45 eval 10ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/webServer-to-eval.bqrs.
+[23/45 eval 2s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/network-to-shell.bqrs.
+[24/45 eval 2s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/network-to-fileWrite.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/body/fileRead-to-requestBody.ql.
+[25/45 eval 22ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/webServer-to-fileWrite.bqrs.
+[26/45 eval 77ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/dataflow/webServer-to-shell.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/body/request-body.ql.
+[27/45 eval 26ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/body/request-body.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/chan/fileRead-to-channel.ql.
+[28/45 eval 239ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/body/fileRead-to-requestBody.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/chan/network-channel.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/clip/clipboard-to-network.ql.
+[29/45 eval 261ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/chan/fileRead-to-channel.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/clip/clipboard-to-terminal.ql.
+[30/45 eval 34ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/chan/network-channel.bqrs.
+[31/45 eval 18ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/clip/clipboard-to-network.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/env/envVar-to-fileWrite.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/env/envVar-to-network.ql.
+[32/45 eval 239ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/clip/clipboard-to-terminal.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/env/envVar.ql.
+[33/45 eval 258ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/env/envVar-to-fileWrite.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/term/terminal-sendText.ql.
+[34/45 eval 105ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/env/envVar.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/ours/term/untrusted-to-terminal.ql.
+[35/45 eval 6ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/term/terminal-sendText.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/source-and-sink/eval.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/source-and-sink/file-read.ql.
+[36/45 eval 149ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/env/envVar-to-network.bqrs.
+[37/45 eval 7ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/source-and-sink/eval.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/source-and-sink/filewrite.ql.
+[38/45 eval 113ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/source-and-sink/file-read.bqrs.
+[39/45 eval 134ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/ours/term/untrusted-to-terminal.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/source-and-sink/insecure-net-res.ql.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/source-and-sink/insecure-url.ql.
+[40/45 eval 25ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/source-and-sink/filewrite.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/source-and-sink/routehandler.ql.
+[41/45 eval 16ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/source-and-sink/insecure-url.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/source-and-sink/shell.ql.
+[42/45 eval 8ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/source-and-sink/routehandler.bqrs.
+Starting evaluation of getting-started/codeql-extra-queries-javascript/source-and-sink/workspace-setting-api.ql.
+[43/45 eval 13ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/source-and-sink/shell.bqrs.
+[44/45 eval 6ms] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/source-and-sink/workspace-setting-api.bqrs.
+[45/45 eval 4.9s] Evaluation done; writing results to getting-started/codeql-extra-queries-javascript/source-and-sink/insecure-net-res.bqrs.
+Shutting down query evaluator.
+run-queries exit code: 0

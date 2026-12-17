@@ -1,0 +1,4 @@
+"source","URL for source","col1"
+"`http:/ ... ?? ''}`","file:///home/claude/ext-src/livepreview/src/connectionInfo/connection.ts:115:27:115:68","source"
+"`http:/ ... w=true`","file:///home/claude/ext-src/livepreview/src/editorPreview/previewManager.ts:70:16:70:96","source"
+"`http:/ ... {path}`","file:///home/claude/ext-src/livepreview/src/editorPreview/previewManager.ts:120:15:120:71","source"

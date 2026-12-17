@@ -1,0 +1,236 @@
+Initializing database at /home/buche167/coverage-db.
+Running build command: []
+[2026-12-06 15:45:53] [build-stdout] Single-threaded extraction.
+[2026-12-06 15:45:53] [build-stdout] Extracting /home/buche167/untrustide-coverage/tests/body.test.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/untrustide-coverage/tests/body.test.js (109 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/untrustide-coverage/tests/chan.test.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/untrustide-coverage/tests/chan.test.js (31 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/untrustide-coverage/tests/clip.test.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/untrustide-coverage/tests/clip.test.js (41 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/untrustide-coverage/tests/env.test.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/untrustide-coverage/tests/env.test.js (29 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/untrustide-coverage/tests/term.test.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/untrustide-coverage/tests/term.test.js (26 ms)
+[2026-12-06 15:45:54] [build-stderr] No externs trap cache found
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/es/es6_collections.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/es/es6_collections.js (54 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/es/intl.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/es/intl.js (22 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/es/es3.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/es/es3.js (118 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/es/es6.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/es/es6.js (62 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/es/es5.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/es/es5.js (22 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/es/proxy.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/es/proxy.js (13 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/es/es2016.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/es/es2016.js (12 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/es/es2017.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/es/es2017.js (13 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/vm/jsshell.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/vm/jsshell.js (52 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/vm/rhino.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/vm/rhino.js (15 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/vm/v8.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/vm/v8.js (21 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/vm/spidermonkey.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/vm/spidermonkey.js (15 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/sys.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/sys.js (27 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/util.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/util.js (41 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/crypto.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/crypto.js (58 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/globals.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/globals.js (96 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/dgram.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/dgram.js (21 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/v8.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/v8.js (15 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/http.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/http.js (38 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/assert.js
+[2026-12-06 15:45:54] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/assert.js (37 ms)
+[2026-12-06 15:45:54] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/querystring.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/querystring.js (20 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/string_decoder.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/string_decoder.js (14 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/net.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/net.js (32 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/process.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/process.js (10 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/dns.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/dns.js (24 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/cluster.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/cluster.js (63 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/domain.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/domain.js (24 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/repl.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/repl.js (36 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/events.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/events.js (28 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/url.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/url.js (22 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/buffer.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/buffer.js (22 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/stream.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/stream.js (62 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/tty.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/tty.js (19 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/module.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/module.js (19 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/zlib.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/zlib.js (39 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/assert_legacy.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/assert_legacy.js (13 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/path.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/path.js (31 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/vm.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/vm.js (20 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/constants.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/constants.js (79 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/tls.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/tls.js (39 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/child_process.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/child_process.js (47 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/https.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/https.js (21 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/console.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/console.js (14 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/timers.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/timers.js (23 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/os.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/os.js (29 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/readline.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/readline.js (27 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/fs.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/fs.js (91 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/punycode.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/nodejs/punycode.js (15 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/streamsapi.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/streamsapi.js (30 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_serviceworker.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_serviceworker.js (31 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/ie_vml.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/ie_vml.js (13 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/fetchapi.js
+[2026-12-06 15:45:55] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/fetchapi.js (26 ms)
+[2026-12-06 15:45:55] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_permissions.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_permissions.js (15 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/ie_event.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/ie_event.js (21 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_elementtraversal.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_elementtraversal.js (17 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_dom.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_dom.js (25 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_touch_event.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_touch_event.js (20 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_event.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_event.js (34 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_pointer_events.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_pointer_events.js (18 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/ie_dom.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/ie_dom.js (51 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_anim_timing.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_anim_timing.js (15 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_encoding.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_encoding.js (15 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_screen_orientation.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_screen_orientation.js (13 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_indexeddb.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_indexeddb.js (39 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/mediasource.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/mediasource.js (19 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_gamepad.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_gamepad.js (15 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_xml.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_xml.js (17 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_xml.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_xml.js (34 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_css3d.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_css3d.js (20 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_css.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_css.js (61 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/intl.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/intl.js (17 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_usercontent.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_usercontent.js (13 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_webcrypto.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_webcrypto.js (23 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/ie_css.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/ie_css.js (21 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_batterystatus.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_batterystatus.js (14 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_navigation_timing.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_navigation_timing.js (30 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/fileapi.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/fileapi.js (47 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_selectors.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_selectors.js (17 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/page_visibility.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/page_visibility.js (13 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_notifications.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_notifications.js (26 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_rtc.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_rtc.js (70 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_range.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_range.js (18 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_dom.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_dom.js (35 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/html5.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/html5.js (137 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/window.js
+[2026-12-06 15:45:56] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/window.js (16 ms)
+[2026-12-06 15:45:56] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/chrome.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/chrome.js (29 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/webgl.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/webgl.js (114 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_midi.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_midi.js (19 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/webstorage.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/webstorage.js (17 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_dom4.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_dom4.js (15 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_geolocation.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_geolocation.js (23 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_requestidlecallback.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_requestidlecallback.js (17 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_event.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_event.js (23 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_dom1.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_dom1.js (50 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_css.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_css.js (22 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_device_sensor_event.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_device_sensor_event.js (16 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/flash.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/flash.js (25 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_ext.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/gecko_ext.js (14 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/iphone.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/iphone.js (25 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_css.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_css.js (77 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_dom3.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_dom3.js (35 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_event.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/webkit_event.js (12 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_dom2.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_dom2.js (76 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/url.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/url.js (16 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/whatwg_encoding.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/whatwg_encoding.js (13 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_event3.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/web/w3c_event3.js (14 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/lib/should.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/lib/should.js (28 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/lib/bdd.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/lib/bdd.js (15 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/lib/vows.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/lib/vows.js (22 ms)
+[2026-12-06 15:45:57] [build-stdout] Extracting /home/buche167/codeql/javascript/tools/data/externs/lib/jquery-3.2.js
+[2026-12-06 15:45:57] [build-stdout] Done extracting /home/buche167/codeql/javascript/tools/data/externs/lib/jquery-3.2.js (88 ms)
+Finalizing database at /home/buche167/coverage-db.
+Successfully created database at /home/buche167/coverage-db.

@@ -1,0 +1,69 @@
+case,gap,existing expected,existing actual,ours expected,ours actual,existing flow queries that fired,our queries that fired,catalogue listings
+BODY-01,BODY,SILENT,SILENT,FIRE,FIRE,-,body_fileRead-to-requestBody (1),"body_request-body (1), source-and-sink_file-read (1)"
+BODY-02,BODY,SILENT,SILENT,FIRE,FIRE,-,body_fileRead-to-requestBody (1),"body_request-body (1), source-and-sink_file-read (1)"
+BODY-03,BODY,SILENT,SILENT,FIRE,FIRE,-,body_fileRead-to-requestBody (1),"body_request-body (1), source-and-sink_file-read (1)"
+BODY-04,BODY,SILENT,SILENT,FIRE,FIRE,-,body_fileRead-to-requestBody (1),"body_request-body (2), source-and-sink_file-read (1)"
+BODY-05,BODY,SILENT,SILENT,FIRE,FIRE,-,body_fileRead-to-requestBody (1),"body_request-body (1), source-and-sink_file-read (1)"
+BODY-06,BODY,SILENT,SILENT,FIRE,FIRE,-,body_fileRead-to-requestBody (1),"body_request-body (1), source-and-sink_file-read (1)"
+BODY-07,BODY,SILENT,SILENT,SILENT,SILENT,-,-,"body_request-body (1), source-and-sink_file-read (1)"
+BODY-08,BODY,SILENT,SILENT,SILENT,SILENT,-,-,source-and-sink_file-read (1)
+BODY-09,BODY,FIRE,FIRE,N/A,SILENT,source-and-sink_insecure-net-res (1),-,source-and-sink_file-read (1)
+BODY-10,BODY,FIRE,FIRE,N/A,SILENT,source-and-sink_insecure-net-res (1),-,source-and-sink_file-read (1)
+ENV-01,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-network (1),env_envVar (1)
+ENV-02,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-network (1),env_envVar (1)
+ENV-03,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-network (1),env_envVar (1)
+ENV-04,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-network (1),env_envVar (1)
+ENV-05,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-network (1),env_envVar (1)
+ENV-06,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-network (1),"env_envVar (1), source-and-sink_routehandler (1)"
+ENV-07,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-network (1),"env_envVar (1), source-and-sink_routehandler (1)"
+ENV-08,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-fileWrite (1),"env_envVar (1), source-and-sink_filewrite (1)"
+ENV-09,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-fileWrite (1),"env_envVar (1), source-and-sink_filewrite (1)"
+ENV-10,ENV,SILENT,SILENT,FIRE,FIRE,-,env_envVar-to-fileWrite (1),"env_envVar (1), source-and-sink_filewrite (1)"
+ENV-11,ENV,FIRE,FIRE,FIRE,FIRE,source-and-sink_insecure-net-res (1),env_envVar-to-network (2),"env_envVar (1), source-and-sink_insecure-url (2)"
+ENV-12,ENV,FIRE,FIRE,FIRE,FIRE,source-and-sink_insecure-net-res (1),env_envVar-to-network (2),"env_envVar (1), source-and-sink_insecure-url (2)"
+ENV-13,ENV,FIRE,FIRE,FIRE,FIRE,source-and-sink_insecure-net-res (1),env_envVar-to-network (2),"env_envVar (1), source-and-sink_insecure-url (2)"
+ENV-14,ENV,SILENT,SILENT,SILENT,SILENT,-,-,-
+CHAN-01,CHAN,SILENT,SILENT,FIRE,FIRE,-,chan_fileRead-to-channel (1),"chan_network-channel (1), source-and-sink_file-read (1)"
+CHAN-02,CHAN,SILENT,SILENT,FIRE,FIRE,-,chan_fileRead-to-channel (1),"chan_network-channel (1), source-and-sink_file-read (1)"
+CHAN-03,CHAN,SILENT,SILENT,FIRE,FIRE,-,chan_fileRead-to-channel (1),"chan_network-channel (1), source-and-sink_file-read (1)"
+CHAN-04,CHAN,SILENT,SILENT,FIRE,FIRE,-,chan_fileRead-to-channel (1),"chan_network-channel (1), source-and-sink_file-read (1)"
+CHAN-05,CHAN,SILENT,SILENT,FIRE,FIRE,-,chan_fileRead-to-channel (1),"chan_network-channel (1), source-and-sink_file-read (1)"
+CHAN-06,CHAN,SILENT,SILENT,SILENT,SILENT,-,-,"chan_network-channel (1), source-and-sink_file-read (1)"
+CHAN-07,CHAN,SILENT,SILENT,SILENT,SILENT,-,-,chan_network-channel (1)
+CHAN-08,CHAN,SILENT,SILENT,SILENT,SILENT,-,-,chan_network-channel (1)
+CHAN-09,CHAN,SILENT,SILENT,SILENT,SILENT,-,-,chan_network-channel (1)
+CHAN-10,CHAN,FIRE,FIRE,N/A,SILENT,source-and-sink_insecure-net-res (1),-,source-and-sink_file-read (1)
+TERM-01,TERM,SILENT,SILENT,FIRE,FIRE,-,term_untrusted-to-terminal (1),"term_terminal-sendText (1), source-and-sink_file-read (1)"
+TERM-02,TERM,SILENT,SILENT,FIRE,FIRE,-,term_untrusted-to-terminal (1),"dataflow_vscode-getConfiguration-node (1), term_terminal-sendText (1), source-and-sink_workspace-setting-api (1)"
+TERM-03,TERM,SILENT,SILENT,FIRE,FIRE,-,term_untrusted-to-terminal (1),term_terminal-sendText (1)
+TERM-04,TERM,SILENT,SILENT,FIRE,FIRE,-,term_untrusted-to-terminal (3),"term_terminal-sendText (1), source-and-sink_routehandler (3)"
+TERM-05,TERM,SILENT,SILENT,SILENT,SILENT,-,-,term_terminal-sendText (1)
+TERM-06,TERM,SILENT,SILENT,SILENT,SILENT,-,-,"term_terminal-sendText (1), source-and-sink_file-read (1)"
+TERM-07,TERM,SILENT,SILENT,SILENT,SILENT,-,-,source-and-sink_file-read (1)
+TERM-08,TERM,FIRE,FIRE,SILENT,SILENT,dataflow_fileRead-to-shell (2),-,"source-and-sink_file-read (1), source-and-sink_shell (1)"
+TERM-09,TERM,FIRE,FIRE,SILENT,SILENT,dataflow_webServer-to-shell (3),-,"source-and-sink_routehandler (3), source-and-sink_shell (1)"
+CLIP-01,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-02,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-03,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-04,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-05,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-06,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-07,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-08,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,term_terminal-sendText (1)
+CLIP-09,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-10,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-11,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-12,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-13,CLIP,SILENT,SILENT,FIRE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-14,CLIP,SILENT,SILENT,PROBE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-15,CLIP,SILENT,SILENT,PROBE,FIRE,-,clip_clipboard-to-terminal (1),term_terminal-sendText (1)
+CLIP-16,CLIP,SILENT,SILENT,PROBE,SILENT,-,-,-
+CLIP-17,CLIP,SILENT,SILENT,PROBE,SILENT,-,-,-
+CLIP-18,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,-
+CLIP-19,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,-
+CLIP-20,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,source-and-sink_shell (1)
+CLIP-21,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,term_terminal-sendText (1)
+CLIP-22,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,term_terminal-sendText (1)
+CLIP-23,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,term_terminal-sendText (1)
+CLIP-24,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,-
+CLIP-25,CLIP,SILENT,SILENT,SILENT,SILENT,-,-,term_terminal-sendText (1)
