@@ -1,25 +1,6 @@
 # UntrustIDE extension: coverage tests and results
 
-This folder holds our new CodeQL queries for UntrustIDE, the test cases they run on, and the results table
-(`coverage_results.xlsx`). For each gap we address, the table shows two things: the existing UntrustIDE
-queries stay silent on our test cases, and our query fires.
-
-It is a trimmed version of the "UntrustIDE coverage kit". The kit audited all 38 UntrustIDE queries and listed
-14 candidate gaps (G1–G14). We keep three of those gaps plus one new one. The other gaps are listed as out of
-scope on the Gaps sheet, and the kit has the evidence for them.
-
-## Naming
-
-Each gap has a code. The same code names its case IDs, its test file and its query folder.
-
-| Gap | Kit gap | What the existing queries miss | Test file | Cases | Queries |
-|---|---|---|---|---|---|
-| `BODY` | G1 | Data in a request body, header or socket write | `tests/body.test.js` | BODY-01 … 10 | `queries/body/` |
-| `ENV` | G2 | Environment variables as a source | `tests/env.test.js` | ENV-01 … 14 | `queries/env/` |
-| `CHAN` | G14 | Other network channels: WebSocket, dgram, dns, tls, `vscode.env.openExternal` | `tests/chan.test.js` | CHAN-01 … 10 | `queries/chan/` |
-| `TERM` | new | `terminal.sendText()` runs shell commands without `child_process` | `tests/term.test.js` | TERM-01 … 09 | `queries/term/` |
-
-Within each gap, cases come in this order: cases our query should catch, then cases where nothing should fire, then controls.
+This folder holds our CodeQL queries for UntrustIDE, the test cases they run on, and the results tables generated from their build scripts. 
 
 ## Layout
 
@@ -39,7 +20,6 @@ Within each gap, cases come in this order: cases our query should catch, then ca
   - The env and terminal groups' test functions keep their code unchanged. They were merged into `env.test.js` and `term.test.js`.
 - `scripts/run.sh`: builds the database from `tests/` and runs every existing query plus ours.
 - `scripts/which_fired.py`: works out which queries reported each case and writes `fired.csv`, whose columns match the table.
-- `coverage_results.xlsx`: the results table (Results sheet), the gaps (Gaps sheet) and setup notes (Notes sheet).
 
 ## Running it
 
